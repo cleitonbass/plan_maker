@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Planos de Aula ABNT",
+  "description": "Aplicação web offline para criação, formatação e exportação de Planos de Aula nas normas ABNT com suporte a DOCX e PDF.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
